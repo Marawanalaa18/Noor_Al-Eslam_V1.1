@@ -5,6 +5,7 @@
 
 import React from 'react';
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { Analytics } from '@vercel/analytics/react';
 import { Layout } from './components/Layout';
 import { Home } from './pages/Home';
 import { PrayerTimes } from './pages/PrayerTimes';
@@ -42,6 +43,7 @@ export default function App() {
               <Route path="settings/athan" element={<AthanSettings />} />
             </Route>
           </Routes>
+          <Analytics />
         </BrowserRouter>
       </AudioProvider>
     </ThemeProvider>
