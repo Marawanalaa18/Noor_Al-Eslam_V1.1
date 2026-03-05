@@ -5,6 +5,7 @@
 
 import React from 'react';
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import { Layout } from './components/Layout';
 import { Home } from './pages/Home';
 import { PrayerTimes } from './pages/PrayerTimes';
@@ -42,6 +43,7 @@ export default function App() {
               <Route path="settings/athan" element={<AthanSettings />} />
             </Route>
           </Routes>
+          <SpeedInsights />
         </BrowserRouter>
       </AudioProvider>
     </ThemeProvider>
